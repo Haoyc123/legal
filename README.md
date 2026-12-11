@@ -11,7 +11,10 @@ https://haoyc123.github.io/legal/
 legal/
 ├─ README.md
 ├─ index.html                     目录页，列出各游戏的协议链接
-└─ zombie-tide-fortress/          尸潮堡垒（TikTok 小游戏）
+├─ zombie-tide-fortress/          尸潮堡垒（TikTok 小游戏）
+│  ├─ privacy-policy.html
+│  └─ terms-of-use.html
+└─ sugar-peel/                    Sugar Peel（TikTok 小游戏）
    ├─ privacy-policy.html
    └─ terms-of-use.html
 ```
@@ -21,6 +24,7 @@ legal/
 | 游戏 | 隐私政策 | 用户协议 |
 |---|---|---|
 | Zombie Tide Fortress（尸潮堡垒） | https://haoyc123.github.io/legal/zombie-tide-fortress/privacy-policy.html | https://haoyc123.github.io/legal/zombie-tide-fortress/terms-of-use.html |
+| Sugar Peel | https://haoyc123.github.io/legal/sugar-peel/privacy-policy.html | https://haoyc123.github.io/legal/sugar-peel/terms-of-use.html |
 
 ## 规矩
 
