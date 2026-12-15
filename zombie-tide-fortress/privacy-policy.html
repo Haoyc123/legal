@@ -22,7 +22,7 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta">Zombie Tide Fortress<br>
-Effective date: December 11, 2026 (updated: analytics provider changed to Mixpanel)<br>
+Effective date: December 15, 2026 (updated: TikTok login credential is exchanged for a game user ID on our server)<br>
 Operator: DANUBE DELTA TRADING LLC<br>
 Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
 
@@ -45,7 +45,7 @@ Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
 <ol>
   <li><strong>Game progress.</strong> Your progress, heroes, in-game currency, daily check-ins and settings are saved on your device using the local storage provided by the TikTok mini game platform. They are used only so that you can continue playing next time. Game progress is not uploaded to our servers or to Mixpanel.</li>
   <li><strong>Anonymous identifier.</strong> The anonymous ID described in Section 2 is also stored on your device.</li>
-  <li><strong>TikTok login credential.</strong> When the Game starts, it calls TikTok's silent login and receives a temporary login credential. This credential stays in your device's memory only while the Game is running. We do not send it to any server, and we do not use it to obtain your TikTok nickname, profile photo or other profile information.</li>
+  <li><strong>TikTok login credential and game user ID.</strong> When the Game starts, it calls TikTok's silent login and receives a temporary, single-use login credential. The first time, the Game sends this credential to our server, which exchanges it with TikTok for an identifier that is unique to you within this Game (the "open_id") and returns that identifier to the Game. Our server does not store the credential, the open_id or any access token received from TikTok. The open_id is then stored only on your device, so the exchange does not happen again on later launches. We do not send the open_id to Mixpanel, and we do not use the credential to obtain your TikTok nickname, profile photo or other profile information. Our server runs on Cloudflare Workers, provided by Cloudflare, Inc. (United States); see <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>.</li>
 </ol>
 
 <h2>4. Third-party service: Mixpanel</h2>
@@ -61,7 +61,7 @@ Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
 <p>When you use these features, TikTok may collect and process related information, such as device information and your interactions with ads, in accordance with its own privacy policy. TikTok is responsible for that processing, and we do not control it. See TikTok's Privacy Policy at <a href="https://www.tiktok.com/legal/privacy-policy">https://www.tiktok.com/legal/privacy-policy</a>. We can only see aggregated reports provided by TikTok, which do not include your personal information.</p>
 
 <h2>6. Sharing and sale</h2>
-<p>We share the data listed in Section 2 only with Mixpanel for analytics purposes. Except as required by law, we do not sell, rent or share your information with anyone else.</p>
+<p>We share the data listed in Section 2 only with Mixpanel for analytics purposes. The login credential described in Section 3 passes through our server hosted on Cloudflare only to obtain your game user ID from TikTok. Except as required by law, we do not sell, rent or share your information with anyone else.</p>
 
 <h2>7. Retention and deletion</h2>
 <ul>
