@@ -17,7 +17,10 @@ legal/
 ├─ sugarpeel/                     Sugar Peel（TikTok 小游戏，路径按后台已填链接）
 │  ├─ privacy.html
 │  └─ terms.html
-└─ health-symptom-tracker/        Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.）
+├─ health-symptom-tracker/        Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.）
+│  ├─ privacy-policy.html
+│  └─ terms-of-use.html
+└─ auguriel/                      Auguriel（App）
    ├─ privacy-policy.html
    └─ terms-of-use.html
 ```
@@ -29,6 +32,7 @@ legal/
 | Zombie Tide Fortress（尸潮堡垒） | https://haoyc123.github.io/legal/zombie-tide-fortress/privacy-policy.html | https://haoyc123.github.io/legal/zombie-tide-fortress/terms-of-use.html |
 | Sugar Peel | https://haoyc123.github.io/legal/sugarpeel/privacy.html | https://haoyc123.github.io/legal/sugarpeel/terms.html |
 | Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.） | https://haoyc123.github.io/legal/health-symptom-tracker/privacy-policy.html | https://haoyc123.github.io/legal/health-symptom-tracker/terms-of-use.html |
+| Auguriel（App） | https://haoyc123.github.io/legal/auguriel/privacy-policy.html | https://haoyc123.github.io/legal/auguriel/terms-of-use.html |
 
 ## 规矩
 
