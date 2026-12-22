@@ -22,7 +22,7 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta">Zombie Tide Fortress<br>
-Effective date: December 15, 2026 (updated: TikTok login credential is exchanged for a game user ID on our server)<br>
+Effective date: December 22, 2026 (updated: startup and troubleshooting data, more device information, share links, and game events reported to TikTok)<br>
 Operator: DANUBE DELTA TRADING LLC<br>
 Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
 
@@ -30,22 +30,24 @@ Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
 <p>This Privacy Policy applies to Zombie Tide Fortress (the "Game"), a mini game that runs inside the TikTok app. The Game is developed and operated by DANUBE DELTA TRADING LLC ("we", "us" or "our").</p>
 
 <h2>2. Information we collect (analytics)</h2>
-<p>The Game uses Mixpanel, a third-party analytics service, to understand how players play and where they get stuck, so that we can improve the Game. When you open the Game, the following information is sent over the network to Mixpanel:</p>
+<p>The Game uses Mixpanel, a third-party analytics service, to understand how players play and where they get stuck, so that we can improve the Game. When you open the Game (starting while it is still loading), the following information is sent over the network to Mixpanel:</p>
 <ol>
-  <li><strong>Anonymous identifier.</strong> A random ID generated the first time the Game runs and stored on your device. It is used to tell players and play sessions apart. It is not your TikTok account, and we do not link it to your TikTok identity.</li>
-  <li><strong>Device and environment information.</strong> Game version and build, whether you are using a test or release build, and basic technical information that is sent automatically with network requests (such as the request user agent).</li>
+  <li><strong>Anonymous identifier.</strong> A random ID generated the first time the Game runs and stored on your device. It is used to tell players and play sessions apart. It is not your TikTok account, and we do not link it to your TikTok identity. If you share the Game with a friend from inside the Game, the share link contains this random ID, a source tag and the level number. When a friend opens the Game from that link, we record the sharer's ID so that we can count new players brought by sharing. Each launch also gets a random launch ID, used to connect the records from the same launch.</li>
+  <li><strong>Device and environment information.</strong> Game version and build, whether you are using a test or release build, phone brand and model, operating system and version, TikTok app version, mini game base library version, network type (such as Wi-Fi, 4G or 5G), the number of times the Game has been launched on your device, and basic technical information that is sent automatically with network requests (such as the request user agent).</li>
   <li><strong>Approximate location.</strong> Mixpanel infers your country or region (possibly down to city level) from your IP address. Mixpanel does not store the IP address itself for this purpose. We do not obtain your precise location.</li>
-  <li><strong>In-game activity.</strong> Time of first launch, which day since first launch and which play session an event belongs to; level starts, completions and failures; where you watched rewarded video ads; and in-game currency and items earned and spent.</li>
+  <li><strong>In-game activity.</strong> Time of first launch, which day since first launch and which play session an event belongs to; how you entered the Game (for example from an ad, the TikTok sidebar, a home screen shortcut or a share link); which screens and pop-ups you viewed and how the game was paused; which step of the new player tutorial you reached and what you did there; level starts and results (outcome, duration, wave, and whether you revived) and skills picked during a level; taps on rewarded ad buttons and whether the ad was shown, delayed, completed or not completed; hero draws, daily check-ins, idle rewards, shop purchases and upgrades; in-game currency and items earned and spent; and whether you tapped share and what the result was.</li>
+  <li><strong>Startup and troubleshooting information.</strong> The progress and duration of each startup step, downloaded bytes and retry counts for game resources, the image format used, and whether you left while the Game was loading; script and loading errors, error codes and original error messages returned by TikTok interfaces such as ads and login (which may include file paths of the game code), the raw information the platform returns when an ad is closed, and the reason a share failed.</li>
 </ol>
 <p>We do <strong>not</strong> collect your name, email address, phone number, precise location, contacts, photos or payment information, and we do not obtain your TikTok nickname, profile photo or friends.</p>
-<p>This information is used only to measure retention, tune level difficulty, evaluate where rewarded ads are offered and troubleshoot problems. It is not used to show you targeted advertising, and it is not sold.</p>
+<p>The information we send to Mixpanel is used only to measure retention, understand where players enter the Game from, tune level difficulty, evaluate where rewarded ads are offered, improve loading speed and troubleshoot problems. We do not use the data sent to Mixpanel to show you targeted advertising, and we do not sell it. For the game events sent to TikTok, see Section 5.</p>
 <p>The Game has no user accounts and no in-app purchases, and it does not ask for device permissions such as camera, microphone, location or photos.</p>
 
 <h2>3. Information processed on your device</h2>
 <ol>
-  <li><strong>Game progress.</strong> Your progress, heroes, in-game currency, daily check-ins and settings are saved on your device using the local storage provided by the TikTok mini game platform. They are used only so that you can continue playing next time. Game progress is not uploaded to our servers or to Mixpanel.</li>
+  <li><strong>Game progress.</strong> Your progress, heroes, in-game currency, daily check-ins and settings are saved on your device using the local storage provided by the TikTok mini game platform. They are used only so that you can continue playing next time. The save file itself is not uploaded to our servers or to Mixpanel; game events such as those about levels and resources, listed in Sections 2 and 5, are sent.</li>
   <li><strong>Anonymous identifier.</strong> The anonymous ID described in Section 2 is also stored on your device.</li>
   <li><strong>TikTok login credential and game user ID.</strong> When the Game starts, it calls TikTok's silent login and receives a temporary, single-use login credential. The first time, the Game sends this credential to our server, which exchanges it with TikTok for an identifier that is unique to you within this Game (the "open_id") and returns that identifier to the Game. Our server does not store the credential, the open_id or any access token received from TikTok. The open_id is then stored only on your device, so the exchange does not happen again on later launches. We do not send the open_id to Mixpanel, and we do not use the credential to obtain your TikTok nickname, profile photo or other profile information. Our server runs on Cloudflare Workers, provided by Cloudflare, Inc. (United States); see <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>.</li>
+  <li><strong>Pending analytics records.</strong> Analytics records that could not be sent are kept on your device and sent again later.</li>
 </ol>
 
 <h2>4. Third-party service: Mixpanel</h2>
@@ -57,24 +59,27 @@ Contact: <a href="mailto:haoyc777@gmail.com">haoyc777@gmail.com</a></p>
   <li><strong>Rewarded video ads.</strong> When you choose to watch an ad, TikTok plays the ad. After it finishes, the Game grants the reward.</li>
   <li><strong>Revisit rewards.</strong> When you return to the Game from the TikTok sidebar or a home screen shortcut, TikTok determines whether you are eligible, and the Game grants the reward accordingly.</li>
   <li><strong>Startup time reporting.</strong> When the first screen becomes playable, the Game notifies the TikTok platform once so that TikTok can measure loading speed.</li>
+  <li><strong>Game event reporting.</strong> The Game uses an interface provided by TikTok to send TikTok the following events: loading completed (with the time), levels cleared (with level information), gold and diamonds earned and spent (with amounts), hero and wall upgrades, and leaving the Game (with the time). TikTok uses these events to measure and optimize ad delivery and to analyze how the Game is used. Because the Game runs inside TikTok, TikTok may associate these events with your TikTok account or device.</li>
+  <li><strong>Sharing.</strong> When you choose to share, the Game uses TikTok's sharing feature. The share link contains the random ID described in Section 2, a source tag and the level number.</li>
 </ul>
 <p>When you use these features, TikTok may collect and process related information, such as device information and your interactions with ads, in accordance with its own privacy policy. TikTok is responsible for that processing, and we do not control it. See TikTok's Privacy Policy at <a href="https://www.tiktok.com/legal/privacy-policy">https://www.tiktok.com/legal/privacy-policy</a>. We can only see aggregated reports provided by TikTok, which do not include your personal information.</p>
 
 <h2>6. Sharing and sale</h2>
-<p>We share the data listed in Section 2 only with Mixpanel for analytics purposes. The login credential described in Section 3 passes through our server hosted on Cloudflare only to obtain your game user ID from TikTok. Except as required by law, we do not sell, rent or share your information with anyone else.</p>
+<p>We share the data listed in Section 2 with Mixpanel for analytics purposes. The game events described in Section 5 are sent to TikTok to measure and optimize ad delivery. The login credential described in Section 3 passes through our server hosted on Cloudflare only to obtain your game user ID from TikTok. People who receive your share link can see the random ID in the link. Except as described above and as required by law, we do not sell, rent or share your information with anyone else.</p>
 
 <h2>7. Retention and deletion</h2>
 <ul>
   <li>Your game progress is stored only on your device. If you remove the Game or clear its data within the TikTok app, your progress and the anonymous ID on your device will be deleted and cannot be recovered.</li>
   <li>Data sent to Mixpanel is retained in accordance with Mixpanel's data retention policy. We generally review aggregated reports.</li>
   <li>If you would like analytics data that has already been sent to be deleted, please email us. Because this data is not linked to your identity, please include roughly when you played and your device model so that we can work with Mixpanel to find and delete it. We may not be able to confirm that a particular anonymous record belongs to you; if so, we will let you know.</li>
+  <li>The events sent to TikTok described in Section 5 are retained and processed by TikTok under its privacy policy. To access or delete them, please make a request to TikTok using the methods described in TikTok's Privacy Policy.</li>
 </ul>
 
 <h2>8. Children</h2>
 <p>The Game is not directed to children under 13, or to anyone below the minimum age required to use TikTok in their region.</p>
 
 <h2>9. Your rights</h2>
-<p>Depending on the laws where you live, you may have the right to access or delete your personal information, or to object to or restrict our processing of it. The Game currently does not offer an in-game setting to turn off analytics. If you do not want to be included in analytics, you can stop using the Game and email us to request deletion of data that has already been sent. If you have any questions about this Privacy Policy, please contact us at the email address below.</p>
+<p>Depending on the laws where you live, you may have the right to access or delete your personal information, or to object to or restrict our processing of it. The Game currently does not offer an in-game setting to turn off analytics or game event reporting. If you do not want to be included in analytics, you can stop using the Game and email us to request deletion of data that has already been sent. If you have any questions about this Privacy Policy, please contact us at the email address below.</p>
 
 <h2>10. Changes to this policy</h2>
 <p>If the Game adds new features or services in the future that require processing new information, we will update this Privacy Policy and the effective date above before doing so.</p>
