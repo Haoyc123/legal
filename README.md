@@ -20,7 +20,10 @@ legal/
 ├─ health-symptom-tracker/        Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.）
 │  ├─ privacy-policy.html
 │  └─ terms-of-use.html
-└─ auguriel/                      Auguriel（App）
+├─ auguriel/                      Auguriel（App）
+│  ├─ privacy-policy.html
+│  └─ terms-of-use.html
+└─ gpu-rush/                      GPU Rush（TikTok 小游戏）
    ├─ privacy-policy.html
    └─ terms-of-use.html
 ```
@@ -33,6 +36,7 @@ legal/
 | Sugar Peel | https://haoyc123.github.io/legal/sugarpeel/privacy.html | https://haoyc123.github.io/legal/sugarpeel/terms.html |
 | Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.） | https://haoyc123.github.io/legal/health-symptom-tracker/privacy-policy.html | https://haoyc123.github.io/legal/health-symptom-tracker/terms-of-use.html |
 | Auguriel（App） | https://haoyc123.github.io/legal/auguriel/privacy-policy.html | https://haoyc123.github.io/legal/auguriel/terms-of-use.html |
+| GPU Rush | https://haoyc123.github.io/legal/gpu-rush/privacy-policy.html | https://haoyc123.github.io/legal/gpu-rush/terms-of-use.html |
 
 ## 规矩
 
