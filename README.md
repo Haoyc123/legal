@@ -23,9 +23,12 @@ legal/
 ├─ auguriel/                      Auguriel（App）
 │  ├─ privacy-policy.html
 │  └─ terms-of-use.html
-└─ gpu-rush/                      GPU Rush（TikTok 小游戏）
+├─ gpu-rush/                      GPU Rush（TikTok 小游戏）
+│  ├─ privacy-policy.html
+│  └─ terms-of-use.html
+└─ gpu-rush-ios/                  GPU Rush（iOS）
    ├─ privacy-policy.html
-   └─ terms-of-use.html
+   └─ support.html                技术支持页
 ```
 
 ## 已上线的网址
@@ -37,6 +40,9 @@ legal/
 | Pip: Chronic Illness Support（App，原名 Health Symptom Tracker & Meds，主体 INVOICE MAKER Ltd.） | https://haoyc123.github.io/legal/health-symptom-tracker/privacy-policy.html | https://haoyc123.github.io/legal/health-symptom-tracker/terms-of-use.html |
 | Auguriel（App） | https://haoyc123.github.io/legal/auguriel/privacy-policy.html | https://haoyc123.github.io/legal/auguriel/terms-of-use.html |
 | GPU Rush | https://haoyc123.github.io/legal/gpu-rush/privacy-policy.html | https://haoyc123.github.io/legal/gpu-rush/terms-of-use.html |
+| GPU Rush（iOS） | https://haoyc123.github.io/legal/gpu-rush-ios/privacy-policy.html | 未上线 |
+
+GPU Rush（iOS）技术支持页：https://haoyc123.github.io/legal/gpu-rush-ios/support.html
 
 ## 规矩
 
