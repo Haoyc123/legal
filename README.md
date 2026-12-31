@@ -26,6 +26,9 @@ legal/
 ├─ gpu-rush/                      GPU Rush（TikTok 小游戏）
 │  ├─ privacy-policy.html
 │  └─ terms-of-use.html
+├─ help-her-shine/                Help Her Shine（TikTok 小游戏）
+│  ├─ privacy-policy.html
+│  └─ terms-of-use.html
 └─ gpu-rush-ios/                  GPU Rush（iOS）
    ├─ privacy-policy.html
    └─ support.html                技术支持页
@@ -41,6 +44,7 @@ legal/
 | Auguriel（App） | https://haoyc123.github.io/legal/auguriel/privacy-policy.html | https://haoyc123.github.io/legal/auguriel/terms-of-use.html |
 | GPU Rush | https://haoyc123.github.io/legal/gpu-rush/privacy-policy.html | https://haoyc123.github.io/legal/gpu-rush/terms-of-use.html |
 | GPU Rush（iOS） | https://haoyc123.github.io/legal/gpu-rush-ios/privacy-policy.html | 未上线 |
+| Help Her Shine | https://haoyc123.github.io/legal/help-her-shine/privacy-policy.html | https://haoyc123.github.io/legal/help-her-shine/terms-of-use.html |
 
 GPU Rush（iOS）技术支持页：https://haoyc123.github.io/legal/gpu-rush-ios/support.html
 
